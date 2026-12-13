@@ -1,0 +1,17 @@
+{
+  "name": "threejs-canvas-starter",
+  "version": "0.1.0",
+  "description": "Minimal Three.js canvas project",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+.autohand/
+.DS_Store
+.env
+.env.*
+!.env.example
+logs/
+*.log
+dist/
+build/
+coverage/
+.vite/
